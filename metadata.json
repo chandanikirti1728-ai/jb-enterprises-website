@@ -1,0 +1,6 @@
+{
+  "name": "J&B Enterprises - Imitation Jewellery",
+  "description": "Elegance That Completes Your Look. Premium, stylish imitation jewellery for women and men by J&B Enterprises.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
